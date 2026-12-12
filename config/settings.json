@@ -1,0 +1,15 @@
+{
+  "build": "qwqa-23ef55",
+  "stack": [
+    "java",
+    "php",
+    "python"
+  ],
+  "flags": {
+    "core": true,
+    "utils": false,
+    "misc": true
+  },
+  "revision": 298,
+  "rev": "qmh8-3e70"
+}
